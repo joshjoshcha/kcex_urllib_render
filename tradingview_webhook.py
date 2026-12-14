@@ -19,7 +19,7 @@ def webhook():
         side = data["side"].lower()
         symbol = data["symbol"].upper()
 
-        allowed_symbols = {"BONK_USDT", "SHIB_USDT", "DOGE_USDT", "TON_USDT", "POPCAT_USDT"}
+        allowed_symbols = {"BONK_USDT", "SHIB_USDT", "DOGE_USDT", "TON_USDT", "POPCAT_USDT", "PEPE_USDT"}
         if symbol not in allowed_symbols:
             print(f"[ERROR] Invalid symbol: {symbol}")
             return

@@ -14,7 +14,8 @@ volume_multipliers = {
     "SHIB_USDT": 100000,
     "DOGE_USDT": 10,
     "TON_USDT": 1,
-    "POPCAT_USDT": 10
+    "POPCAT_USDT": 10,
+    "PEPE_USDT": 100000
 }
 
 def generate_content_sign(payload: dict, token: str, timestamp: str):
@@ -112,6 +113,7 @@ def open_trade(side, symbol):
 
     risk_multiplier = {
         "BONK_USDT": 2,
+        "PEPE_USDT": 2,
         "SHIB_USDT": 0.25,
         "DOGE_USDT": 0.25,
         "TON_USDT": 0.25,
